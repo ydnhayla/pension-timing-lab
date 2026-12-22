@@ -97,7 +97,7 @@
       id: id, earlyYears: earlyYears, lateYears: lateYears,
       startAge: startAge, rate: m.rate, adjusted: m.adjusted, family: m.family, monthly: m.total,
       diff: m.total - (basic + family),
-      label: earlyYears < 0 ? (earlyYears + '년 조기') : (lateYears > 0 ? ('+' + lateYears + '년 연기') : '정상 수령')
+      label: earlyYears < 0 ? (Math.abs(earlyYears) + '년 조기') : (lateYears > 0 ? (lateYears + '년 연기') : '정상 수령')
     };
   }
 
